@@ -1,0 +1,116 @@
+/* Phase 2: Resets & General Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #D2691E;
+}
+/* Flexbox Header/Nav */
+header {
+    background: #222;
+    color: wheat;
+    padding: 1rem 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+     display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+#hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   text-align: center;
+    background: #f4f4f4;
+}
+
+/* Project Grid with Flex-Wrap */
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 2rem 5%;
+}
+
+.card {
+    flex: 1 1 300px; /* Grows, shrinks, and has a base width */
+    height: 200px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+     justify-content: center;
+    border-radius: 8px;
+}
+
+/* Phase 3: Form Styling */
+.contact-form {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 5%;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+     margin-bottom: 1rem;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+.social-links a {
+    color: white;
+    font-size: 24px; /* Icon size */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Hover effects for brand colors */
+.social-links a:hover .fa-facebook { color: #1877F2; }
+.social-links a:hover .fa-instagram { color: #E4405F; }
+/* Accessibility: Touch target size for mobile */
+.social-links a {
+    display: inline-block;
+    padding: 10px; /* Makes them easier to tap on phones */
+}

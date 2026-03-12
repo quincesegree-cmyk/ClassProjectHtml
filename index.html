@@ -1,0 +1,113 @@
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class html page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header role="banner">
+        <nav>
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        </header>
+
+    <main>
+        <section id="hero" class="flex-center">
+            <h1>Hi, I'm Shawn Segree</h1>
+            <p>A web developer building accessible digital experiences.</p>
+            <a href="#projects" class="cta-btn">View My Work</a>
+        </section>
+        <div class="projects-grid">
+            <!--Project 1:Picture Focus-->
+            <article class="card project-1">
+            <div class="card-image">
+            <img src="ihandball-spezial-shoes.avif" alt="Project 1 Image">
+            <div class="card-content">
+                <h3>Project 1: Picture Focus</h3>
+                <p>A photo gallery app that emphasizes accessibility and responsive design.</p>
+            </div>
+            </article>
+             <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <article class="card">Project 1</article>
+                <article class="card">Project 2</article>
+                <article class="card">Project 3</article>
+                 </div>
+        </section>
+        <div class="projects-grid">
+            <!--Project 1:Picture Focus-->
+            <article class="card project-1">
+            <div class="card-image">
+            <img src="ihandball-spezial-shoes.avif" alt="Project 1 Image">
+            <div class="card-content">
+                <h3>Project 1: Picture Focus</h3>
+                <p>A photo gallery app that emphasizes accessibility and responsive design.</p>
+            </div>
+            </article>
+             <!-- Project 2: Video -->
+         <article class="card">
+        <!-- Using HTML5 Video Tag -->
+        <video controls class="project-media">
+            <source src="334302_tiny.mp4" type="video/mp4/webm">
+            <video controls class="project-media">
+        </video>
+        <div class="card-content">
+            <h3>Project Two</h3>
+            <p>Watch this video demo of my latest app.</p>
+        </div>
+    </article>
+     <!-- Project 3: Upcoming Text -->
+    <article class="card upcoming">
+        <div class="upcoming-overlay">
+            <p>Project 3: Coming Soon</p>
+        </div>
+    </article>
+</div>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <form action="#" method="POST" class="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="user_name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="user_email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="user_message" rows="4" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+             </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Shawn Segree. Built with HTML & CSS.</p>
+        <div class="social-links">
+        <!-- Facebook Link -->
+        <a href="https://www.facebook.com" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           aria-label="Follow me on Facebook">
+           <i class="fab fa-facebook"></i>
+        </a>
+          <!-- Instagram Link -->
+        <a href="https://www.instagram.com" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           aria-label="Follow me on Instagram profile">
+           <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    </footer>
+</body>
+</html>
