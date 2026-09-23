@@ -1,0 +1,9 @@
+item_name,category,price,cost,prep_time_min
+Burger,Main,12.99,4.5,15
+Pizza,Main,15.99,5.2,20
+Pasta,Main,13.99,4.8,18
+Salad,Main,9.99,3.2,10
+Steak,Main,24.99,10.0,25
+Sushi,Main,18.99,7.5,30
+Fries,Appetizer,5.99,1.8,8
+Soda,Beverage,2.99,0.8,2
